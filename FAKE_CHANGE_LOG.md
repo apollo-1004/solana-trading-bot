@@ -4,3 +4,4 @@
 2024-10-03 20:24:00 +0000 - Optimized performance of sorting algorithm
 2024-10-04 11:57:59 +0000 - Added support for error reporting
 2024-10-04 15:40:39 +0000 - Added support for dark mode
+2024-10-04 19:58:52 +0000 - Fixed broken links in documentation
