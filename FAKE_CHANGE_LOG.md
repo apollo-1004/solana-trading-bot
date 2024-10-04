@@ -5,3 +5,4 @@
 2024-10-04 11:57:59 +0000 - Added support for error reporting
 2024-10-04 15:40:39 +0000 - Added support for dark mode
 2024-10-04 19:58:52 +0000 - Fixed broken links in documentation
+2024-10-04 16:51:27 +0000 - Implemented feature toggle functionality
