@@ -10,3 +10,4 @@
 2024-10-06 16:15:18 +0000 - Implemented pagination for large datasets
 2024-10-06 08:05:16 +0000 - Added support for web sockets
 2024-10-06 19:25:11 +0000 - Fixed issue with CSRF protection
+2024-10-15 20:30:51 +0000 - Fixed broken integration tests
