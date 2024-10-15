@@ -11,3 +11,4 @@
 2024-10-06 08:05:16 +0000 - Added support for web sockets
 2024-10-06 19:25:11 +0000 - Fixed issue with CSRF protection
 2024-10-15 20:30:51 +0000 - Fixed broken integration tests
+2024-10-15 13:02:54 +0000 - Fixed security vulnerability
