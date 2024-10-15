@@ -12,3 +12,4 @@
 2024-10-06 19:25:11 +0000 - Fixed issue with CSRF protection
 2024-10-15 20:30:51 +0000 - Fixed broken integration tests
 2024-10-15 13:02:54 +0000 - Fixed security vulnerability
+2024-10-15 19:20:18 +0000 - Fixed race condition in concurrent processes
