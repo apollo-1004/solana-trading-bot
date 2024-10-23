@@ -20,3 +20,4 @@
 2024-10-18 19:52:20 +0000 - Added support for webhooks
 2024-10-18 20:34:54 +0000 - Fixed broken integration tests
 2024-10-23 17:45:24 +0000 - Refactored JavaScript code for better modularity
+2024-10-23 11:46:21 +0000 - Implemented feature toggle functionality
