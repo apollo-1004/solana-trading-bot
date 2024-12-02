@@ -64,3 +64,4 @@
 2024-12-02 10:31:12 +0000 - Added support for dark mode
 2024-12-02 15:43:13 +0000 - Added support for webhooks
 2024-12-02 18:07:15 +0000 - Added support for Docker deployment
+2024-12-02 09:45:55 +0000 - Fixed XSS vulnerability
