@@ -61,3 +61,4 @@
 2024-11-30 11:54:29 +0000 - Fixed bug in user session management
 2024-11-30 11:57:55 +0000 - Fixed issue with timezone conversion
 2024-11-30 12:12:12 +0000 - Fixed issue with infinite scroll
+2024-12-02 10:31:12 +0000 - Added support for dark mode
