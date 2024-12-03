@@ -65,3 +65,4 @@
 2024-12-02 15:43:13 +0000 - Added support for webhooks
 2024-12-02 18:07:15 +0000 - Added support for Docker deployment
 2024-12-02 09:45:55 +0000 - Fixed XSS vulnerability
+2024-12-03 14:02:18 +0000 - Optimized database schema
