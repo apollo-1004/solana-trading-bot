@@ -66,3 +66,4 @@
 2024-12-02 18:07:15 +0000 - Added support for Docker deployment
 2024-12-02 09:45:55 +0000 - Fixed XSS vulnerability
 2024-12-03 14:02:18 +0000 - Optimized database schema
+2024-12-05 10:31:36 +0000 - Added support for geolocation
